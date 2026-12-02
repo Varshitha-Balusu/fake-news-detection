@@ -1,7 +1,7 @@
 import joblib
 import streamlit as st
 
-MODEL_PATH = "artifacts/fake_news_model.joblib"
+MODEL_PATH = "fake_news_model.joblib"
 
 st.set_page_config(page_title="Fake News Classifier", page_icon="📰")
 st.title("📰 Fake News Classifier")
